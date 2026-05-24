@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0b0d10" />
+  <title>Mitch's 12-Week Program</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" type="image/svg+xml" href="icon.svg" />
+  <link rel="apple-touch-icon" href="icon.svg" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="Mitch 12wk" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <h1 id="program-title">Mitch's 12-Week Program</h1>
+    <p id="program-subtitle" class="subtitle"></p>
+    <p id="weekly-schedule" class="schedule"></p>
+  </header>
+
+  <main id="app">
+    <nav class="tabs phase-tabs" id="phase-tabs" aria-label="Phase"></nav>
+
+    <section class="phase-info" id="phase-info"></section>
+
+    <nav class="tabs week-tabs" id="week-tabs" aria-label="Week"></nav>
+
+    <div class="deload-banner" id="deload-banner" hidden></div>
+
+    <nav class="tabs workout-tabs" id="workout-tabs" aria-label="Workout"></nav>
+
+    <section class="workout" id="workout"></section>
+
+    <footer class="achilles-rule" id="achilles-rule"></footer>
+  </main>
+
+  <script src="app.js?v=3"></script>
+</body>
+</html>

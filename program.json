@@ -1,0 +1,552 @@
+{
+  "title": "Mitch's 12-Week Program",
+  "subtitle": "Strength · Conditioning · Power — Achilles-aware",
+  "youtubeSearchPrefix": "https://www.youtube.com/results?search_query=",
+  "weeklySchedule": "Mon Legs · Tue Cardio · Wed Core · Fri Plyo  (rest Thu / Sat / Sun)",
+  "achillesRule": "Pain ≤ 3/10 during session, no morning-after stiffness > 30 min, no escalation week-over-week. If two consecutive sessions trigger > 3/10 or next-day stiffness, regress that exercise.",
+  "phases": [
+    {
+      "id": 1,
+      "name": "Foundation",
+      "weekRange": "Weeks 1–4",
+      "focus": "Movement quality, base capacity, Achilles-safe loading. Heels-elevated squat patterns and isometric/tempo calf work introduce load without aggressive eccentric stretch.",
+      "deloadNote": "Week 4 is deload: same exercises, ~50% sets, ~80% load. Keep intent on warm-ups, drop top-end work. Optional: swap the plyo session for a pool jog or mobility flow.",
+      "workouts": [
+        {
+          "id": "legs",
+          "name": "Legs",
+          "theme": "Foundation strength — heels-elevated squat + hinge + single-leg",
+          "duration": "45 min",
+          "blocks": [
+            {
+              "name": "Warm-up · 5 min",
+              "exercises": [
+                {"name": "Easy rower or bike", "prescription": "5 min Zone 1", "note": ""},
+                {"name": "World's greatest stretch", "prescription": "5 / side", "note": ""},
+                {"name": "Bodyweight squat to stand", "prescription": "10 reps", "note": ""}
+              ]
+            },
+            {
+              "name": "A · Main squat",
+              "exercises": [
+                {"name": "Heels-elevated DB goblet squat", "prescription": "4 × 8–10 @ RPE 7", "note": "Wedge or 5 lb plate under heels. 2 min rest between sets."}
+              ]
+            },
+            {
+              "name": "B · Hinge superset",
+              "exercises": [
+                {"name": "Trap-bar deadlift", "prescription": "4 × 8 @ RPE 7", "note": "B1 — alternate with B2, 90 sec rest."},
+                {"name": "Hanging knee raise", "prescription": "3 × 10", "note": "B2 — strict, no kip, no cross-body."}
+              ]
+            },
+            {
+              "name": "C · Single-leg + posterior chain",
+              "exercises": [
+                {"name": "Rear-foot-elevated split squat", "prescription": "3 × 10 / side", "note": "C1 — keep front-foot heel grounded."},
+                {"name": "45-degree back extension", "prescription": "3 × 12", "note": "C2 — bodyweight or light plate on chest."}
+              ]
+            },
+            {
+              "name": "D · Calf loading (rehab-style)",
+              "exercises": [
+                {"name": "Seated calf raise heavy slow", "prescription": "3 × 8 @ 4-1-4-1 tempo", "note": "Heavy slow resistance for Achilles. No bounce, no rebound."}
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cardio",
+          "name": "Cardio",
+          "theme": "Zone 2 capacity + light power-endurance finisher",
+          "duration": "45 min",
+          "blocks": [
+            {
+              "name": "Warm-up · 5 min",
+              "exercises": [
+                {"name": "Easy bike or rower", "prescription": "5 min progressively building", "note": ""}
+              ]
+            },
+            {
+              "name": "A · Main work",
+              "exercises": [
+                {"name": "Concept2 rower steady state", "prescription": "25 min Zone 2", "note": "Stroke rate 22–26. Nasal-breathing pace; able to hold a sentence."}
+              ]
+            },
+            {
+              "name": "B · Power-endurance finisher",
+              "exercises": [
+                {"name": "Kettlebell swing", "prescription": "5 rounds × 10 reps", "note": "B1 — hip drive, KB floats."},
+                {"name": "Front plank", "prescription": "5 rounds × 30 sec", "note": "B2 — alternate with swings. ~1 min total per round."}
+              ]
+            },
+            {
+              "name": "Cooldown · 5 min",
+              "exercises": [
+                {"name": "Walking cooldown", "prescription": "5 min easy", "note": "Bring HR back to baseline."}
+              ]
+            }
+          ]
+        },
+        {
+          "id": "core",
+          "name": "Core",
+          "theme": "Anti-extension + anti-rotation base",
+          "duration": "45 min",
+          "blocks": [
+            {
+              "name": "Warm-up · 5 min",
+              "exercises": [
+                {"name": "Easy bike", "prescription": "3 min", "note": ""},
+                {"name": "Cat cow", "prescription": "10 reps", "note": ""},
+                {"name": "Bird dog", "prescription": "5 / side", "note": ""}
+              ]
+            },
+            {
+              "name": "A · Anti-extension + anti-rotation",
+              "exercises": [
+                {"name": "RKC plank", "prescription": "3 × 30–45 sec", "note": "A1 — full-body brace, glutes squeezed."},
+                {"name": "Pallof press half-kneeling", "prescription": "3 × 10 / side", "note": "A2 — resist the pull, slow tempo."}
+              ]
+            },
+            {
+              "name": "B · Anti-extension + loaded carry",
+              "exercises": [
+                {"name": "Dead bug contralateral", "prescription": "3 × 10 / side", "note": "B1 — low back glued to floor, slow tempo."},
+                {"name": "Suitcase carry", "prescription": "3 × 30 m / side", "note": "B2 — heavy DB or KB, stay upright."}
+              ]
+            },
+            {
+              "name": "C · Anti-lateral-flexion + anti-extension",
+              "exercises": [
+                {"name": "Side plank feet stacked", "prescription": "3 × 30 sec / side", "note": "C1 — straight line ankle to ear."},
+                {"name": "Ab wheel rollout from knees", "prescription": "3 × 8", "note": "C2 — control eccentric, no lumbar sag."}
+              ]
+            },
+            {
+              "name": "Finisher · 5 min",
+              "exercises": [
+                {"name": "Easy rower or bike", "prescription": "5 min Zone 1", "note": "Flush the system."}
+              ]
+            }
+          ]
+        },
+        {
+          "id": "plyo",
+          "name": "Plyo",
+          "theme": "Upper-body plyo + rotational power + Achilles-safe lower-body power (KB + sled only this phase)",
+          "duration": "45 min",
+          "blocks": [
+            {
+              "name": "Warm-up · 8 min",
+              "exercises": [
+                {"name": "Easy bike", "prescription": "5 min", "note": "No jumping in warm-up."},
+                {"name": "World's greatest stretch", "prescription": "3 / side", "note": ""},
+                {"name": "Scapular pushup", "prescription": "10 reps", "note": ""},
+                {"name": "Glute bridge", "prescription": "10 reps", "note": ""}
+              ]
+            },
+            {
+              "name": "Block A · Upper plyo + rotation (4 rounds, 90 sec rest)",
+              "exercises": [
+                {"name": "Clap pushup", "prescription": "4 × 5 reps", "note": "A1 — explosive, full ROM. Regress to hands-elevated clap pushup if needed."},
+                {"name": "Medicine ball rotational throw to wall", "prescription": "4 × 5 / side", "note": "A2 — hard intent, hips drive."}
+              ]
+            },
+            {
+              "name": "Block B · Lower-body power (KB)",
+              "exercises": [
+                {"name": "Kettlebell swing", "prescription": "5 × 8 reps", "note": "Moderate-heavy bell, hard and controlled (~RPE 7). Hip-driven, breathe through it. 90 sec rest."}
+              ]
+            },
+            {
+              "name": "Block C · Upper plyo + rotation (4 rounds)",
+              "exercises": [
+                {"name": "Medicine ball overhead slam", "prescription": "4 × 6 reps", "note": "C1 — stand still, no jump. Hard, controlled."},
+                {"name": "Medicine ball scoop toss shotput", "prescription": "4 × 5 / side", "note": "C2 — sideways throw to wall."}
+              ]
+            },
+            {
+              "name": "Block D · Alactic power (sled)",
+              "exercises": [
+                {"name": "Sled push moderate-heavy (alt: assault bike 10 sec hard, not max)", "prescription": "4 × 15 m", "note": "Concentric-only. Effort ~7–8 / 10 with breath under control. Full rest (2 min). No sled? Sub: 4 × 10 sec assault bike at hard pace, not all-out."}
+              ]
+            },
+            {
+              "name": "Cooldown · 5 min",
+              "exercises": [
+                {"name": "Walk + easy mobility", "prescription": "5 min", "note": ""}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Strength & Hypertrophy",
+      "weekRange": "Weeks 5–8",
+      "focus": "Heavier loads at moderate reps, longer intervals, more dynamic core. Introduce low-amplitude lower-body power (broad jump + stick, sled accel).",
+      "deloadNote": "Week 8 is deload: same exercises, ~50% sets, ~80% load. Cut one plyo session for a pool / mobility flush.",
+      "workouts": [
+        {
+          "id": "legs",
+          "name": "Legs",
+          "theme": "Bilateral strength — back squat + Romanian DL + walking lunge",
+          "duration": "45 min",
+          "blocks": [
+            {
+              "name": "Warm-up · 5 min",
+              "exercises": [
+                {"name": "Easy bike", "prescription": "3 min", "note": ""},
+                {"name": "Goblet squat to stand", "prescription": "8 reps", "note": ""},
+                {"name": "Bodyweight Romanian deadlift", "prescription": "8 reps", "note": ""}
+              ]
+            },
+            {
+              "name": "A · Main squat",
+              "exercises": [
+                {"name": "Back squat moderate stance", "prescription": "5 × 5–8 @ RPE 7", "note": "Controlled depth, no bouncing out of the hole. Leave 2–3 reps in reserve. 2–3 min rest."}
+              ]
+            },
+            {
+              "name": "B · Hinge superset",
+              "exercises": [
+                {"name": "Barbell Romanian deadlift", "prescription": "4 × 8", "note": "B1 — slow eccentric, hinge to mid-shin."},
+                {"name": "Hanging leg raise", "prescription": "3 × 10", "note": "B2 — strict, no momentum."}
+              ]
+            },
+            {
+              "name": "C · Single-leg + hip extension",
+              "exercises": [
+                {"name": "Walking lunge with DBs", "prescription": "3 × 10 / side", "note": "C1 — short stride, soft on the push-off."},
+                {"name": "Barbell hip thrust", "prescription": "3 × 10", "note": "C2 — full lockout, 1 sec pause at top."}
+              ]
+            },
+            {
+              "name": "D · Calf loading",
+              "exercises": [
+                {"name": "Standing calf raise tempo", "prescription": "3 × 10 @ 3-1-3-1", "note": "Moderate load. Full ROM but no aggressive bounce out of the bottom."}
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cardio",
+          "name": "Cardio",
+          "theme": "Intervals + mixed-modality AMRAP",
+          "duration": "45 min",
+          "blocks": [
+            {
+              "name": "Warm-up · 5 min",
+              "exercises": [
+                {"name": "Bike progressive build", "prescription": "5 min", "note": "Last 30 sec at near-interval pace."}
+              ]
+            },
+            {
+              "name": "A · Assault bike intervals",
+              "exercises": [
+                {"name": "Assault bike intervals", "prescription": "12 rounds × 15 sec hard / 45 sec easy", "note": "RPE 7–8 — hard, breath under control between sets. Not all-out. Same RPM each round beats fading."}
+              ]
+            },
+            {
+              "name": "B · AMRAP conditioning",
+              "exercises": [
+                {"name": "12 min AMRAP — row 10 cal", "prescription": "10 cal per round", "note": "B1 — Concept2 rower."},
+                {"name": "12 min AMRAP — kettlebell swing", "prescription": "10 reps per round", "note": "B2 — moderate bell."},
+                {"name": "12 min AMRAP — pushup", "prescription": "10 reps per round", "note": "B3 — strict, no kick-up."}
+              ]
+            },
+            {
+              "name": "Cooldown · 5 min",
+              "exercises": [
+                {"name": "Walking cooldown", "prescription": "5 min", "note": ""}
+              ]
+            }
+          ]
+        },
+        {
+          "id": "core",
+          "name": "Core",
+          "theme": "Dynamic + carries + hanging strength",
+          "duration": "45 min",
+          "blocks": [
+            {
+              "name": "Warm-up · 5 min",
+              "exercises": [
+                {"name": "Easy rower or bike", "prescription": "3 min", "note": ""},
+                {"name": "Dead bug", "prescription": "5 / side", "note": ""},
+                {"name": "Hollow body hold", "prescription": "20 sec", "note": ""}
+              ]
+            },
+            {
+              "name": "A · Anti-extension + anti-rotation under load",
+              "exercises": [
+                {"name": "Hollow body hold", "prescription": "4 × 30 sec", "note": "A1 — low back pinned, ribs down."},
+                {"name": "Renegade row", "prescription": "3 × 8 / side", "note": "A2 — hips square, no rotation. Use DBs that won't tip."}
+              ]
+            },
+            {
+              "name": "B · Adductor + rotation",
+              "exercises": [
+                {"name": "Copenhagen plank", "prescription": "3 × 20 sec / side", "note": "B1 — top leg on bench, regress to short-lever (knee on bench)."},
+                {"name": "Cable horizontal chop", "prescription": "3 × 10 / side", "note": "B2 — half-kneeling, fast concentric / slow eccentric."}
+              ]
+            },
+            {
+              "name": "C · Hanging strength + carry",
+              "exercises": [
+                {"name": "Hanging knee raise", "prescription": "4 × 10–12", "note": "C1 — strict, no kip."},
+                {"name": "Single-arm DB overhead carry", "prescription": "3 × 30 m / side", "note": "C2 — locked-out arm, stable shoulder."}
+              ]
+            },
+            {
+              "name": "Finisher · 5 min",
+              "exercises": [
+                {"name": "Easy rower or bike", "prescription": "5 min", "note": ""}
+              ]
+            }
+          ]
+        },
+        {
+          "id": "plyo",
+          "name": "Plyo",
+          "theme": "Adds low-amplitude lower-body power: broad jump + stick, sled sprint, KB snatch",
+          "duration": "45 min",
+          "blocks": [
+            {
+              "name": "Warm-up · 8 min",
+              "exercises": [
+                {"name": "Easy bike", "prescription": "5 min", "note": ""},
+                {"name": "World's greatest stretch", "prescription": "3 / side", "note": ""},
+                {"name": "Bodyweight squat", "prescription": "10 reps", "note": ""},
+                {"name": "Glute bridge", "prescription": "10 reps", "note": ""}
+              ]
+            },
+            {
+              "name": "Block A · Upper plyo + rotation (4 rounds, 90 sec rest)",
+              "exercises": [
+                {"name": "Plyometric pushup to box", "prescription": "4 × 5 reps", "note": "A1 — push off floor, land hands on low box."},
+                {"name": "Landmine rotational punch", "prescription": "4 × 5 / side", "note": "A2 — explosive hip rotation drives the punch."}
+              ]
+            },
+            {
+              "name": "Block B · Low-amplitude lower-body power",
+              "exercises": [
+                {"name": "Broad jump and stick", "prescription": "4 × 3 reps", "note": "Single rep, full reset between reps. Focus on SOFT, absorbed landing. Walk back."}
+              ]
+            },
+            {
+              "name": "Block C · Ballistic strength",
+              "exercises": [
+                {"name": "Single-arm kettlebell snatch", "prescription": "4 × 5 / side", "note": "Triple extension, KB punches overhead. No impact."}
+              ]
+            },
+            {
+              "name": "Block D · Sled power",
+              "exercises": [
+                {"name": "Sled push moderate-heavy (alt: assault bike 10 sec hard, not max)", "prescription": "5 × 15 m", "note": "D1 — effort ~7–8 / 10, breath under control. Full rest (2 min). No sled? Sub: 5 × 10 sec assault bike at hard pace, not all-out."},
+                {"name": "Sled sprint light (alt: assault bike 15 sec at ~80%)", "prescription": "4 × 15 m", "note": "D2 — light load, focus on knee-drive intent. No sled? Sub: 4 × 15 sec assault bike at ~80% effort."}
+              ]
+            },
+            {
+              "name": "Block E · Med-ball finisher",
+              "exercises": [
+                {"name": "Medicine ball front slam", "prescription": "3 × 6 reps", "note": "Slam between feet, controlled intent."}
+              ]
+            },
+            {
+              "name": "Cooldown · 5 min",
+              "exercises": [
+                {"name": "Walk + mobility", "prescription": "5 min", "note": ""}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Power & Peak",
+      "weekRange": "Weeks 9–12",
+      "focus": "Lower-rep strength work, sustained intervals, dynamic / loaded core, expanded plyo (broad jump + single bound for distance). Quality and movement intent over peak intensity throughout.",
+      "deloadNote": "Week 12 is deload: same exercises, ~50% sets, ~80% load. Optionally finish with one easy pool / mobility day instead of plyo.",
+      "workouts": [
+        {
+          "id": "legs",
+          "name": "Legs",
+          "theme": "Heavy low-rep + cluster sets — trap-bar DL + back squat + single-leg",
+          "duration": "45 min",
+          "blocks": [
+            {
+              "name": "Warm-up · 5 min",
+              "exercises": [
+                {"name": "Bike progressive build", "prescription": "3 min", "note": ""},
+                {"name": "World's greatest stretch", "prescription": "3 / side", "note": ""},
+                {"name": "Empty barbell deadlift", "prescription": "8 reps", "note": ""}
+              ]
+            },
+            {
+              "name": "A · Main hinge",
+              "exercises": [
+                {"name": "Trap-bar deadlift", "prescription": "5 × 5 @ RPE 7", "note": "Smooth reps, no grind. Leave 2–3 reps in reserve. 2½ min rest between sets."}
+              ]
+            },
+            {
+              "name": "B · Main squat",
+              "exercises": [
+                {"name": "Back squat", "prescription": "4 × 5 @ RPE 7", "note": "Controlled depth. Leave 2–3 reps in reserve. 2 min rest."}
+              ]
+            },
+            {
+              "name": "C · Single-leg superset",
+              "exercises": [
+                {"name": "Single-leg Romanian deadlift", "prescription": "3 × 8 / side", "note": "C1 — slow, no rotation."},
+                {"name": "Step-up to bench", "prescription": "3 × 8 / side", "note": "C2 — drive through front leg, step down with control."}
+              ]
+            },
+            {
+              "name": "D · Posterior chain finisher",
+              "exercises": [
+                {"name": "Glute-ham raise", "prescription": "3 × 10", "note": "Assisted as needed. Substitute 45-deg back extension if no GHD."}
+              ]
+            },
+            {
+              "name": "E · Calf",
+              "exercises": [
+                {"name": "Standing calf raise", "prescription": "3 × 10", "note": "Moderate load. Smooth tempo, no pain."}
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cardio",
+          "name": "Cardio",
+          "theme": "Rower HIIT + KB swing EMOM",
+          "duration": "45 min",
+          "blocks": [
+            {
+              "name": "Warm-up · 5 min",
+              "exercises": [
+                {"name": "Easy rower or bike", "prescription": "5 min", "note": ""}
+              ]
+            },
+            {
+              "name": "A · Rower intervals",
+              "exercises": [
+                {"name": "Concept2 rower 500m repeats", "prescription": "6 × 500m at 2k pace + 10–15 sec / 2 min rest", "note": "Sustainable hard, RPE 7–8. Repeatable split, breath under control. Not all-out."}
+              ]
+            },
+            {
+              "name": "B · Kettlebell swing EMOM",
+              "exercises": [
+                {"name": "Kettlebell swing EMOM", "prescription": "10 min · 12 reps top of each minute", "note": "Moderate bell. Smooth, controlled reps. Rest the remainder of the minute."}
+              ]
+            },
+            {
+              "name": "Cooldown · 5 min",
+              "exercises": [
+                {"name": "Walking cooldown", "prescription": "5 min", "note": ""}
+              ]
+            }
+          ]
+        },
+        {
+          "id": "core",
+          "name": "Core",
+          "theme": "Loaded carries + dynamic rotation + hanging strength",
+          "duration": "45 min",
+          "blocks": [
+            {
+              "name": "Warm-up · 5 min",
+              "exercises": [
+                {"name": "Easy bike", "prescription": "3 min", "note": ""},
+                {"name": "Bird dog", "prescription": "5 / side", "note": ""},
+                {"name": "Cat cow", "prescription": "10 reps", "note": ""}
+              ]
+            },
+            {
+              "name": "A · Hanging strength + rotation",
+              "exercises": [
+                {"name": "Hanging leg raise strict", "prescription": "4 × 8", "note": "A1 — toes high, no kip, no cross-body."},
+                {"name": "Landmine rotation rainbow", "prescription": "3 × 6 / side", "note": "A2 — controlled arc overhead."}
+              ]
+            },
+            {
+              "name": "B · Heavy carry + iso",
+              "exercises": [
+                {"name": "Suitcase carry heavy", "prescription": "3 × 40 m / side", "note": "B1 — heaviest weight you can hold without tilting."},
+                {"name": "Pallof iso + overhead reach", "prescription": "3 × 30 sec / side", "note": "B2 — resist rotation while reaching arms overhead."}
+              ]
+            },
+            {
+              "name": "C · Rotational power",
+              "exercises": [
+                {"name": "Medicine ball rotational throw to wall", "prescription": "4 × 5 / side", "note": "Max intent — hips drive, follow through."}
+              ]
+            },
+            {
+              "name": "Finisher · 5 min",
+              "exercises": [
+                {"name": "Easy rower", "prescription": "5 min Zone 1", "note": ""}
+              ]
+            }
+          ]
+        },
+        {
+          "id": "plyo",
+          "name": "Plyo",
+          "theme": "Plyo quality — broad jump + single bound, controlled landings, no weighted jumping",
+          "duration": "45 min",
+          "blocks": [
+            {
+              "name": "Warm-up · 8 min",
+              "exercises": [
+                {"name": "Easy bike", "prescription": "5 min", "note": ""},
+                {"name": "World's greatest stretch", "prescription": "3 / side", "note": ""},
+                {"name": "Glute bridge", "prescription": "10 reps", "note": ""},
+                {"name": "Scapular pushup", "prescription": "10 reps", "note": ""}
+              ]
+            },
+            {
+              "name": "Block A · Upper plyo + rotation (4 rounds, 90 sec rest)",
+              "exercises": [
+                {"name": "Plyometric pushup to box", "prescription": "4 × 5 reps", "note": "A1 — push off floor, land hands on low box. Regress to hands-elevated clap pushup if needed."},
+                {"name": "Medicine ball scoop toss shotput", "prescription": "4 × 5 / side", "note": "A2 — controlled intent."}
+              ]
+            },
+            {
+              "name": "Block B · Broad jump (single-rep, full reset)",
+              "exercises": [
+                {"name": "Broad jump and stick", "prescription": "5 × 3 reps", "note": "Single rep, full reset between reps. SOFT, absorbed landing. Walk back. No rebounds."}
+              ]
+            },
+            {
+              "name": "Block C · Single bound for distance (controlled)",
+              "exercises": [
+                {"name": "Single bound for distance", "prescription": "4 × 3 / side", "note": "One bound off one leg at ~75% effort, stick the landing, walk back. Quality over distance. NEVER repeated rebounds."}
+              ]
+            },
+            {
+              "name": "Block D · Ballistic strength",
+              "exercises": [
+                {"name": "Single-arm kettlebell snatch", "prescription": "4 × 5 / side", "note": "Hard and controlled, quality reps. Breath under control between sets."}
+              ]
+            },
+            {
+              "name": "Block E · Sled accel",
+              "exercises": [
+                {"name": "Sled accel hard, not max (alt: assault bike 8 sec at ~80%)", "prescription": "5 × 10 m", "note": "Moderate-heavy load, short distance. Effort ~7–8 / 10, breath under control. Full rest (2 min). No sled? Sub: 5 × 8 sec assault bike at ~80% effort, full rest."}
+              ]
+            },
+            {
+              "name": "Cooldown · 5 min",
+              "exercises": [
+                {"name": "Walk + mobility", "prescription": "5 min", "note": ""}
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
